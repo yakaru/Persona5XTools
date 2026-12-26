@@ -89,7 +89,7 @@ def CalculateTargetPulls(numTargetPulls, numStandardAwarenessRemaining, fourStar
     standardGuaranteeProgress = rollCount
     newStandards = (standardGuaranteeProgress // FREESTANDARDCOUNT)
     standardGuaranteeProgress = standardGuaranteeProgress % FREESTANDARDCOUNT
-    numCognigems += newStandards * 20
+    # numCognigems += newStandards * 20 ## No rebate gems for standard weapons? :( Reported by Lewis on FM Discord
     standardGuarantees = newStandards
     totalCognigems = numCognigems
 
